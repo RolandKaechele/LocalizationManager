@@ -14,6 +14,8 @@ Optionally integrates with [MapLoaderFramework](https://github.com/RolandKaechel
 - **LocalizedText component** — attach to any TMP or UI.Text GameObject; auto-updates on language change
 - **Dynamic key registration** — register extra keys at runtime (used by `MapLoaderLocalizationBridge`)
 - **MapLoaderFramework integration** — `MapLoaderLocalizationBridge` registers inline `localized_names` from map JSON so map names resolve correctly (activated via `LOCALIZATIONMANAGER_MLF`)
+- **DialogueManager integration** — `LocalizationDialogueBridge` (in the DialogueManager package) wires `TextResolver` so all node text, speaker names, and choice labels are auto-localized (activated via `DIALOGUEMANAGER_LM`)
+- **InventoryManager integration** — `LocalizationInventoryBridge` (in the InventoryManager package) resolves item labels and descriptions through `GetText` (activated via `INVENTORYMANAGER_LM`)
 - **Custom Inspector** — language picker, key lookup field, reload button
 
 
@@ -126,6 +128,17 @@ Map JSON with inline localized names:
 ```
 
 
+## Cross-Package Integrations
+
+The following bridges live in their **respective packages** and depend on LocalizationManager:
+
+| Bridge | Package | Define | What it does |
+| ------ | ------- | ------ | ------------ |
+| `LocalizationDialogueBridge` | DialogueManager | `DIALOGUEMANAGER_LM` | Wires `DialogueManager.TextResolver` so node text, speaker names, and choice labels are looked up via `GetText` before display |
+| `LocalizationInventoryBridge` | InventoryManager | `INVENTORYMANAGER_LM` | Exposes `GetLabel` / `GetDescription` helpers that resolve `labelLocalizationKey` / `descriptionLocalizationKey` via `GetText` |
+| `LocalizationEventBridge` | EventManager | `EVENTMANAGER_LM` | Fires a `"language.changed"` `GameEvent` whenever `OnLanguageChanged` fires |
+
+
 ## Runtime API
 
 ### `LocalizationManager`
@@ -173,6 +186,8 @@ Map JSON with inline localized names:
 | Unity 2022.3+ | ✓ | |
 | TextMeshPro | optional | Used by `LocalizedText` if a TMP_Text component is present |
 | MapLoaderFramework | optional | Required when `LOCALIZATIONMANAGER_MLF` is defined |
+| DialogueManager | optional | Required when `DIALOGUEMANAGER_LM` is defined (bridge lives in DialogueManager package) |
+| InventoryManager | optional | Required when `INVENTORYMANAGER_LM` is defined (bridge lives in InventoryManager package) |
 
 
 ## Repository
