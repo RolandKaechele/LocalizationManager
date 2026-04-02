@@ -1,0 +1,30 @@
+{
+  "name": "com.rolandkaechele.localizationmanager",
+  "displayName": "Localization Manager",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "A modular text localization system for Unity. Loads per-language JSON tables from Resources or disk, exposes key-based text lookup, switches language at runtime with automatic UI refresh, and optionally integrates with MapLoaderFramework to resolve localized map names.",
+  "author": {
+    "name": "Roland Kaechele",
+    "url": "https://github.com/RolandKaechele/LocalizationManager"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RolandKaechele/LocalizationManager.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "localization",
+    "i18n",
+    "language",
+    "translation",
+    "2d",
+    "rpg",
+    "framework"
+  ],
+  "documentationUrl": "https://github.com/RolandKaechele/LocalizationManager#readme",
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  }
+}
