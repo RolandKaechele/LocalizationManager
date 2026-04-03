@@ -79,7 +79,7 @@ Place a `.json` file in `Resources/Localization/`:
 ### 3. Look up text from code
 
 ```csharp
-var loc = FindObjectOfType<LocalizationManager.Runtime.LocalizationManager>();
+var loc = FindFirstObjectByType<LocalizationManager.Runtime.LocalizationManager>();
 
 string text = loc.GetText("map.town_square");
 loc.SetLanguage("de");
@@ -110,7 +110,7 @@ Add `LocalizedText` to any `TMP_Text` or `UI.Text` GameObject and set `localizat
 
 ```csharp
 // Get a map's display name in the current language
-var bridge = FindObjectOfType<MapLoaderLocalizationBridge>();
+var bridge = FindFirstObjectByType<MapLoaderLocalizationBridge>();
 string mapName = bridge.GetMapName(mapData);
 ```
 
