@@ -1,0 +1,18 @@
+﻿{
+    "name": "LocalizationManager.Editor",
+    "rootNamespace": "LocalizationManager.Editor",
+    "references": [
+        "LocalizationManager.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
