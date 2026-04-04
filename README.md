@@ -17,6 +17,7 @@ Optionally integrates with [MapLoaderFramework](https://github.com/RolandKaechel
 - **DialogueManager integration** — `LocalizationDialogueBridge` (in the DialogueManager package) wires `TextResolver` so all node text, speaker names, and choice labels are auto-localized (activated via `DIALOGUEMANAGER_LM`)
 - **InventoryManager integration** — `LocalizationInventoryBridge` (in the InventoryManager package) resolves item labels and descriptions through `GetText` (activated via `INVENTORYMANAGER_LM`)
 - **Custom Inspector** — language picker, key lookup field, reload button
+- **Odin Inspector integration** — `SerializedMonoBehaviour` base for full Inspector serialization of complex types; runtime-display fields marked `[ReadOnly]` in Play Mode (activated via `ODIN_INSPECTOR`)
 
 
 ## Installation
@@ -188,6 +189,7 @@ The following bridges live in their **respective packages** and depend on Locali
 | MapLoaderFramework | optional | Required when `LOCALIZATIONMANAGER_MLF` is defined |
 | DialogueManager | optional | Required when `DIALOGUEMANAGER_LM` is defined (bridge lives in DialogueManager package) |
 | InventoryManager | optional | Required when `INVENTORYMANAGER_LM` is defined (bridge lives in InventoryManager package) |
+| Odin Inspector | optional | Required when `ODIN_INSPECTOR` is defined |
 
 
 ## Repository

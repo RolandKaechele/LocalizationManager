@@ -2,6 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
+#if ODIN_INSPECTOR
+using Sirenix.OdinInspector;
+#endif
 
 namespace LocalizationManager.Runtime
 {
@@ -24,7 +27,11 @@ namespace LocalizationManager.Runtime
     /// </summary>
     [AddComponentMenu("LocalizationManager/Localization Manager")]
     [DisallowMultipleComponent]
+#if ODIN_INSPECTOR
+    public class LocalizationManager : SerializedMonoBehaviour
+#else
     public class LocalizationManager : MonoBehaviour
+#endif
     {
         // -------------------------------------------------------------------------
         // Inspector
@@ -38,6 +45,9 @@ namespace LocalizationManager.Runtime
         [SerializeField] private string fallbackLanguage = "en";
 
         [Header("Loaded languages (read-only)")]
+#if ODIN_INSPECTOR
+        [ReadOnly]
+#endif
         [SerializeField] private List<string> loadedLanguageCodes = new();
 
         // -------------------------------------------------------------------------
