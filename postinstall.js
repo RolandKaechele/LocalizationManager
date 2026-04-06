@@ -1,16 +1,16 @@
 // postinstall.js — LocalizationManager
-// Creates required folders and optionally copies example locale files.
+// Creates required folders and optionally copies example files.
 
-const fs   = require('fs');
-const path = require('path');
+const fs       = require('fs');
+const path     = require('path');
 const readline = require('readline');
 
 const assetsDir   = path.resolve(__dirname, '../');
 const examplesDir = path.resolve(__dirname, 'Examples');
 
 const folders = [
-  'Localization',            // external locale JSON files (loaded from disk)
-  'Resources/Localization'  // bundled locale JSON files (loaded via Resources.Load)
+  'Localization',
+  'Resources/Localization',
 ];
 
 folders.forEach(folder => {
@@ -57,7 +57,6 @@ function copyTemplates() {
     console.log('No Examples directory found. Skipping template copy.');
     return;
   }
-
   const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
   rl.question('Copy example files from LocalizationManager/Examples to your Assets folders? (y/N): ', answer => {
     if (answer.trim().toLowerCase() !== 'y') {
@@ -65,10 +64,8 @@ function copyTemplates() {
       rl.close();
       return;
     }
-
     const files = walkDir(examplesDir);
     let idx = 0;
-
     function next() {
       if (idx >= files.length) { console.log('Template copy complete.'); rl.close(); return; }
       const { relPath, absPath } = files[idx++];
@@ -77,7 +74,6 @@ function copyTemplates() {
       if (!fs.existsSync(destDir)) fs.mkdirSync(destDir, { recursive: true });
       copyFileWithPrompt(absPath, dest, rl, next);
     }
-
     next();
   });
 }
