@@ -1,15 +1,42 @@
 {
-  "language": "Deutsch",
-  "languageCode": "de",
-  "entries": [
-    { "key": "map.town_square",          "value": "Stadtplatz"             },
-    { "key": "map.forest_path",          "value": "Waldweg"                },
-    { "key": "map.cave_entrance",        "value": "Höhleneingang"          },
-    { "key": "chapter.01.title",         "value": "Kapitel 1"              },
-    { "key": "chapter.01.subtitle",      "value": "Angriff der Grünen Spinnen" },
-    { "key": "npc.commander.name",       "value": "Kommandant Jan Tenner"  },
-    { "key": "ui.save",                  "value": "Speichern"              },
-    { "key": "ui.load",                  "value": "Laden"                  },
-    { "key": "ui.back",                  "value": "Zurück"                 }
-  ]
+    "language":  "Deutsch",
+    "languageCode":  "de",
+    "entries":  [
+                    {
+                        "key":  "map.town_square",
+                        "value":  "Stadtplatz"
+                    },
+                    {
+                        "key":  "map.forest_path",
+                        "value":  "Waldweg"
+                    },
+                    {
+                        "key":  "map.cave_entrance",
+                        "value":  "Höhleneingang"
+                    },
+                    {
+                        "key":  "chapter.01.title",
+                        "value":  "Kapitel 1"
+                    },
+                    {
+                        "key":  "chapter.01.subtitle",
+                        "value":  "Angriff der Grünen Spinnen"
+                    },
+                    {
+                        "key":  "npc.commander.name",
+                        "value":  "Kommandant Jan Tenner"
+                    },
+                    {
+                        "key":  "ui.save",
+                        "value":  "Speichern"
+                    },
+                    {
+                        "key":  "ui.load",
+                        "value":  "Laden"
+                    },
+                    {
+                        "key":  "ui.back",
+                        "value":  "Zurück"
+                    }
+                ]
 }

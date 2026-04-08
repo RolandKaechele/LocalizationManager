@@ -1,15 +1,42 @@
 {
-  "language": "English",
-  "languageCode": "en",
-  "entries": [
-    { "key": "map.town_square",          "value": "Town Square"            },
-    { "key": "map.forest_path",          "value": "Forest Path"            },
-    { "key": "map.cave_entrance",        "value": "Cave Entrance"          },
-    { "key": "chapter.01.title",         "value": "Chapter 1"              },
-    { "key": "chapter.01.subtitle",      "value": "Attack of the Green Spiders" },
-    { "key": "npc.commander.name",       "value": "Commander Jan Tenner"   },
-    { "key": "ui.save",                  "value": "Save"                   },
-    { "key": "ui.load",                  "value": "Load"                   },
-    { "key": "ui.back",                  "value": "Back"                   }
-  ]
+    "language":  "English",
+    "languageCode":  "en",
+    "entries":  [
+                    {
+                        "key":  "map.town_square",
+                        "value":  "Town Square"
+                    },
+                    {
+                        "key":  "map.forest_path",
+                        "value":  "Forest Path"
+                    },
+                    {
+                        "key":  "map.cave_entrance",
+                        "value":  "Cave Entrance"
+                    },
+                    {
+                        "key":  "chapter.01.title",
+                        "value":  "Chapter 1"
+                    },
+                    {
+                        "key":  "chapter.01.subtitle",
+                        "value":  "Attack of the Green Spiders"
+                    },
+                    {
+                        "key":  "npc.commander.name",
+                        "value":  "Commander Jan Tenner"
+                    },
+                    {
+                        "key":  "ui.save",
+                        "value":  "Save"
+                    },
+                    {
+                        "key":  "ui.load",
+                        "value":  "Load"
+                    },
+                    {
+                        "key":  "ui.back",
+                        "value":  "Back"
+                    }
+                ]
 }
