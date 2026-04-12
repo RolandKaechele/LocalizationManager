@@ -1,7 +1,9 @@
 ﻿{
     "name": "LocalizationManager.Runtime",
     "rootNamespace": "LocalizationManager.Runtime",
-    "references": [],
+    "references": [
+        "Unity.TextMeshPro"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
