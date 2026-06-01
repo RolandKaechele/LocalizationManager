@@ -1,8 +1,10 @@
-﻿{
+{
     "name": "LocalizationManager.Editor",
     "rootNamespace": "LocalizationManager.Editor",
     "references": [
-        "LocalizationManager.Runtime"
+        "LocalizationManager.Runtime",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [
         "Editor"
